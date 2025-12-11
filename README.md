@@ -214,33 +214,6 @@ SPRING_JPA_HIBERNATE_DDL_AUTO: update
    - Click "✓ Mark Complete" button on any task
    - Task automatically disappears from the list
 
-## 🐛 Troubleshooting
-
-### Issue: Port already in use
-**Solution**: Change the port in docker-compose.yml
-```yaml
-ports:
-  - "3307:3306"  # Changed from 3306
-```
-
-### Issue: JAVA_HOME not set
-**Solution**: Set Java path:
-```powershell
-$env:JAVA_HOME = "C:\Program Files\Java\jdk-17"
-```
-
-### Issue: Docker authentication error
-**Solution**: Log out and back in:
-```powershell
-docker logout
-docker login
-```
-
-### Issue: MySQL connection refused
-**Solution**: Ensure MySQL is running or start Docker containers:
-```powershell
-docker compose up -d
-```
 
 ## 📄 Build & Deployment
 
@@ -259,44 +232,3 @@ mvn clean package
 docker compose build
 ```
 
-## 🔐 Security Notes
-
-- Default Spring Security password is generated (check console logs)
-- Never commit sensitive data to version control
-- Update security configuration before production deployment
-
-## 📚 Additional Resources
-
-- [Spring Boot Documentation](https://spring.io/projects/spring-boot)
-- [React Documentation](https://react.dev)
-- [Vite Documentation](https://vitejs.dev)
-- [Docker Documentation](https://docs.docker.com)
-
-## 👨‍💻 Development
-
-### Run tests
-```powershell
-# Backend
-mvn test
-
-# Frontend
-npm run lint
-```
-
-### Code formatting
-```powershell
-# Frontend
-npm run lint
-```
-
-## 📝 License
-
-This project is open source and available under the MIT License.
-
-## 📧 Support
-
-For issues and questions, please create an issue in the repository.
-
----
-
-**Happy Task Managing! 🎯**
